@@ -1,4 +1,4 @@
-## LAB 3 – Gestion des relations et persistance des données avec Spring Data JPA, Hibernate et MySQL
+## LAB 4 – Authentification JWT et sécurisation des API REST avec Spring Security
 
 ## Les tests avec Postman ( Catégories ) : 
 
